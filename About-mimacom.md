@@ -1,4 +1,4 @@
 mimacom is a consulting company based in Switzerland and has several branches across the world. The company was founded in 2016 with the main goal to help their customer to defeat disruptive, digital competitors. mimacom provides several digital services such as end-to-end digitalization projects or developer training. Further, an own development section offers various IT solutions like data engineering, mobile application, digital process management, AI and so on. 
 
-# Our employees
+## Our employees
 Over 350 employees work with mimacon as consultants, software-architects, developers or spciealis to solve digital problems.
