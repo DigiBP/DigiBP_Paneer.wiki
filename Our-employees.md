@@ -1,1 +1,0 @@
-Over 350 employees work with mimacon as consultants, software-architects, developers or spciealis to solve digital problems. 
