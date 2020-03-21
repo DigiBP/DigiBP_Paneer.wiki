@@ -5,3 +5,8 @@ Currently, the billing process is mostly done manually. This process is importan
 
 ## project plan
 ![](Projectplan.png)
+
+## the project team
+Simon Girardin (simon.girardin@students.fhnw.ch)
+Benedikt Bock (benedikt.block@students.fhnw.ch)
+David Huynh (david.huynh@students.fhnw.ch)
