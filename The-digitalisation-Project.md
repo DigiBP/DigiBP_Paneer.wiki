@@ -3,5 +3,5 @@ The main task of this module was to identify a possible process of a chosen comp
 ## The billing process
 Currently, the billing process is mostly done manually. This process is important for the company in order to obtain sufficient financial resources, which is necessary to pay the fix costs in the longterm. In the process, several responsibilities from different departments are necessary to fulfill the billing process. An efficient billing process gives the involved employees more time to concentrate on their main tasks.
 
-## project plan.
-![](projectplan.png)
+## project plan
+![](Projectplan.png)
