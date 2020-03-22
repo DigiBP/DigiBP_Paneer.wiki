@@ -2,7 +2,7 @@
 ![As-is Process](https://raw.githubusercontent.com/DigiBP/DigiBP_Paneer/master/process/As-IsProcess.bpmn20.png)
 ## Description
 This is the billing process of mimacom. There are 4 different lanes.
-| Name | Description |
+| Lane name | Description |
 | --- | --- |
 | Head of Mandate| Employees with the mandate to control the reported times. |
 | Employee | Employee who reported the time |
