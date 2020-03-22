@@ -8,7 +8,7 @@ The project plan will be updated regularly during the project.
 
 ![](https://raw.githubusercontent.com/DigiBP/DigiBP_Paneer/master/Projectplan.png)
 
-## the project team
+## The project team
 * Simon Girardin (simon.girardin@students.fhnw.ch)
 * Benedikt Bock (benedikt.block@students.fhnw.ch)
 * David Huynh (david.huynh@students.fhnw.ch)
